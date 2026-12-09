@@ -7,7 +7,7 @@ Welcome to my hands-on technical portfolio bridging **Mechanical Engineering**, 
 ## Featured Projects
 
 ### 1. [Supplier RFQ & L1 Bid Evaluation Portal](./supplier-rfq-cloud-portal)
-* **Live Cloud Demo:** [Open Interactive Supplier RFQ Portal](https://.github.io/erp-cloud-engineering-portfolio/supplier-rfq-cloud-portal/)
+* **Live Cloud Demo:** [Open Interactive Supplier RFQ Portal](https://darshanapawar0311-gif.github.io/erp-cloud-engineering-portfolio/supplier-rfq-cloud-portal/)
 * **Domain:** SAP S/4HANA Sourcing & Procurement (`ME49` / `ME21N`) + Serverless Cloud Web Hosting
 * **What It Does:** Simulates an automated supplier quotation comparison workflow for industrial components, evaluating unit prices and lead times to identify the lowest compliant bidder (L1) for Purchase Order award.
 * **Tech Stack:** HTML5, CSS3, JavaScript, Linux Git Bash CLI, Git, GitHub Pages (HTTPS CI/CD)
