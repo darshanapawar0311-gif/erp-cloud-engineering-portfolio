@@ -1,9 +1,84 @@
 <!DOCTYPE html>
-<html>
-<head><title>Supplier RFQ & Cloud Portal</title></head>
-<body style="font-family: Arial; margin: 40px;">
-  <h1>Bharat Auto Components - Supplier RFQ Portal (Pune Plant)</h1>
-  <p><b>Active RFQ #60000103:</b> 500x Precision Helical Gears (Material: GEAR-402)</p>
-  <p><b>Cloud Architecture:</b> Serverless Static Web Hosting &amp; CI/CD via GitHub Pages</p>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Darshana Pawar | Supplier RFQ & Cloud Portal</title>
+  <style>
+    body { font-family: 'Segoe UI', Arial, sans-serif; background: #f4f6f9; margin: 0; padding: 30px; color: #1f2937; }
+    .container { max-width: 900px; margin: auto; background: #ffffff; padding: 30px; border-radius: 10px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); }
+    .header { border-bottom: 2px solid #e5e7eb; padding-bottom: 15px; margin-bottom: 25px; display: flex; justify-content: space-between; align-items: center; }
+    .badge { background: #dbeafe; color: #1e40af; padding: 6px 12px; border-radius: 20px; font-size: 13px; font-weight: 600; }
+    table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+    th, td { padding: 12px 15px; text-align: left; border-bottom: 1px solid #e5e7eb; }
+    th { background: #1e3a8a; color: white; }
+    .l1-win { background-color: #dcfce7 !important; font-weight: bold; }
+    button { background: #2563eb; color: white; border: none; padding: 10px 18px; border-radius: 6px; font-size: 14px; cursor: pointer; margin-top: 15px; }
+    button:hover { background: #1d4ed8; }
+    .footer { margin-top: 25px; font-size: 13px; color: #6b7280; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div>
+        <h1 style="margin:0; font-size:24px;">Supplier RFQ &amp; L1 Bid Evaluation Portal</h1>
+        <p style="margin:5px 0 0; color:#4b5563;">Maintained by <b>Darshana Pawar</b> | Plant: Pune Industrial Zone (SAP MM &amp; Cloud Demo)</p>
+      </div>
+      <span class="badge">Hosted on Cloud (GitHub Pages CI/CD)</span>
+    </div>
+
+    <h3>Active RFQ #60000103 — 500x Precision Helical Gears (Material: GEAR-402)</h3>
+    <p>Compare supplier quotations (SAP T-Code <code>ME49</code> logic) and identify the lowest compliant bidder (L1):</p>
+
+    <table id="quoteTable">
+      <tr>
+        <th>Vendor ID</th>
+        <th>Supplier Name</th>
+        <th>Unit Price (INR)</th>
+        <th>Total Quote (500 Units)</th>
+        <th>Lead Time</th>
+        <th>Status</th>
+      </tr>
+      <tr id="v1">
+        <td>VND-101</td>
+        <td>Precision Gears Pune</td>
+        <td>₹440</td>
+        <td>₹2,20,000</td>
+        <td>10 Days</td>
+        <td class="status">Pending Review</td>
+      </tr>
+      <tr id="v2">
+        <td>VND-102</td>
+        <td>Western Transmission Mumbai</td>
+        <td>₹465</td>
+        <td>₹2,32,500</td>
+        <td>8 Days</td>
+        <td class="status">Pending Review</td>
+      </tr>
+      <tr id="v3">
+        <td>VND-103</td>
+        <td>Apex Engineering Chakan</td>
+        <td>₹425</td>
+        <td>₹2,12,500</td>
+        <td>12 Days</td>
+        <td class="status">Pending Review</td>
+      </tr>
+    </table>
+
+    <button onclick="evaluateL1()">Run Automated L1 Price Comparison (ME49)</button>
+
+    <div class="footer">
+      Architecture: Static HTML/CSS/JS deployed via Linux Git Bash CLI &amp; GitHub Pages HTTPS hosting.
+    </div>
+  </div>
+
+  <script>
+    function evaluateL1() {
+      document.getElementById('v3').classList.add('l1-win');
+      document.querySelector('#v3 .status').innerText = '✅ L1 Winner (Award PO - ME21N)';
+      document.querySelector('#v1 .status').innerText = 'Rank 2 (Rejected)';
+      document.querySelector('#v2 .status').innerText = 'Rank 3 (Rejected)';
+    }
+  </script>
 </body>
 </html>
