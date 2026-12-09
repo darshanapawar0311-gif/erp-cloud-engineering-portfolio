@@ -1,1 +1,20 @@
-# erp-cloud-engineering-portfolio
+# ERP, Cloud & Engineering Portfolio — Darshana Pawar
+
+Welcome to my hands-on technical portfolio bridging **Mechanical Engineering**, **SAP S/4HANA Sourcing & Procurement (SAP MM)**, **Linux**, and **Cloud Infrastructure**.
+
+---
+
+## Featured Projects
+
+### 1. [Supplier RFQ & L1 Bid Evaluation Portal](./supplier-rfq-cloud-portal)
+* **Live Cloud Demo:** [Open Interactive Supplier RFQ Portal](https://github.io)
+* **Domain:** SAP S/4HANA Sourcing & Procurement (`ME49` / `ME21N`) + Serverless Cloud Web Hosting
+* **What It Does:** Simulates an automated supplier quotation comparison workflow for industrial components, evaluating unit prices and lead times to identify the lowest compliant bidder (L1) for Purchase Order award.
+* **Tech Stack:** HTML5, CSS3, JavaScript, Linux Git Bash CLI, Git, GitHub Pages (HTTPS CI/CD)
+
+---
+
+## Core Skills & Credentials
+* **ERP & Procurement:** SAP S/4HANA Sourcing & Procurement (Procure-to-Pay, RFQ/Quotation Comparison, Inventory Management, 3-Way Invoice Verification)
+* **Cloud & OS:** Microsoft Azure Fundamentals (`AZ-900` Curriculum), Linux CLI (Ubuntu / Raspberry Pi OS / Git Bash), Git & GitHub CI/CD
+* **Engineering:** Mechanical Engineering (BE), SolidWorks CAD & FEA, Industrial Quality Control & Automation
