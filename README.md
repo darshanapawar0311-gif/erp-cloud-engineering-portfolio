@@ -7,7 +7,7 @@ A unified full-stack cloud portfolio demonstrating **SAP S/4HANA Sourcing & Proc
 ## System Modules
 
 ### 1. [Supplier RFQ & L1 Bid Evaluation Portal](./supplier-rfq-cloud-portal) *(Front-End Cloud Hosting)*
-* **Live Cloud Demo:** [Open Interactive Supplier RFQ Portal](https://github.io)
+* **Live Cloud Demo:** [Open Interactive Supplier RFQ Portal](https://darshanapawar0311-gif.github.io/erp-cloud-engineering-portfolio/supplier-rfq-cloud-portal/)
 * **Function:** Simulates **SAP `ME49` / `ME21N`** vendor quotation evaluation by comparing unit pricing and delivery lead times across suppliers to automatically identify the lowest compliant bidder (**L1**) for Purchase Order award.
 * **Tech Stack:** HTML5, CSS3, JavaScript, Linux Git CLI, GitHub Pages (HTTPS CI/CD)
 
