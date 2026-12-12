@@ -1,26 +1,19 @@
-# ERP, Cloud & Engineering Portfolio — Darshana Pawar
+# End-to-End SAP Procurement & Cloud Engineering Suite
 
-Welcome to my hands-on technical portfolio bridging **Mechanical Engineering**, **SAP S/4HANA Sourcing & Procurement (SAP MM)**, **Linux**, and **Cloud & AI Infrastructure**.
-
----
-
-## Featured Projects
-
-### 1. [Supplier RFQ & L1 Bid Evaluation Portal](./supplier-rfq-cloud-portal)
-* **Live Cloud Demo:** [Open Interactive Supplier RFQ Portal](https://darshanapawar0311-gif.github.io/erp-cloud-engineering-portfolio/supplier-rfq-cloud-portal/)
-* **Domain:** SAP S/4HANA Sourcing & Procurement (`ME49` / `ME21N`) + Serverless Cloud Web Hosting
-* **What It Does:** Simulates an automated supplier quotation comparison workflow for industrial components, evaluating unit prices and lead times to identify the lowest compliant bidder (L1) for Purchase Order award.
-* **Tech Stack:** HTML5, CSS3, JavaScript, Linux Git Bash CLI, Git, GitHub Pages (HTTPS CI/CD)
-
-### 2. [Vision-Based 6-DOF Robotic Arm for Defect Detection & Sorting](./vision-robotic-arm-cloud-ai)
-* **Source Code & Architecture:** [View Python Implementation (`qc_inspector.py`)](./vision-robotic-arm-cloud-ai/qc_inspector.py)
-* **Domain:** Edge-to-Cloud IoT, Industrial Quality Control & Cloud Vision AI
-* **What It Does:** Captures live images of manufacturing parts (bearings, elbow pipes) on a **Raspberry Pi 4 (Linux)**, sends Base64-encoded frames over an **HTTPS REST API** to a cloud **Vision-Language Model (VLM)**, and parses structured JSON verdicts to sort parts via **I²C PWM** servo control (**90% defect detection accuracy**, **100% material classification**).
-* **Tech Stack:** Python, OpenCV, Raspberry Pi OS (Linux), OpenRouter Cloud VLM API, PCA9685 I²C PWM, SolidWorks CAD/FEA
+A unified full-stack cloud portfolio demonstrating **SAP S/4HANA Sourcing & Procurement (`MD04` / `ME49` / `ME51N` / `ME21N`)** workflows across both a live front-end web portal and a containerized Python backend microservice.
 
 ---
 
-## Core Skills & Credentials
-* **ERP & Procurement:** SAP S/4HANA Sourcing & Procurement (Procure-to-Pay, RFQ/Quotation Comparison, Inventory Management, 3-Way Invoice Verification)
-* **Cloud & OS:** Microsoft Azure Fundamentals (`AZ-900` Curriculum), Linux CLI (Ubuntu / Raspberry Pi OS / Git Bash), Git & GitHub CI/CD
-* **Engineering:** Mechanical Engineering (BE), SolidWorks CAD & FEA, Industrial Quality Control & Automation
+## System Modules
+
+### 1. [Supplier RFQ & L1 Bid Evaluation Portal](./supplier-rfq-cloud-portal) *(Front-End Cloud Hosting)*
+* **Live Cloud Demo:** [Open Interactive Supplier RFQ Portal](https://github.io)
+* **Function:** Simulates **SAP `ME49` / `ME21N`** vendor quotation evaluation by comparing unit pricing and delivery lead times across suppliers to automatically identify the lowest compliant bidder (**L1**) for Purchase Order award.
+* **Tech Stack:** HTML5, CSS3, JavaScript, Linux Git CLI, GitHub Pages (HTTPS CI/CD)
+
+### 2. [SAP MRP & Purchase Requisition Microservice](./mrp-reorder-microservice) *(Back-End Docker Container)*
+* **Source Code & Container:** [View Microservice & Dockerfile](./mrp-reorder-microservice)
+* **Function:** Containerized **Python (`FastAPI`)** REST API simulating **SAP `MD04` Stock/Requirements** and **`ME51N` Purchase Requisition** creation:
+  * **`GET /mrp/{part_code}`** — Computes dynamic `Reorder Point = (Daily Demand × Lead Time) + Safety Stock` for plant materials (`SOLENOID-24V`, `GEAR-402`, `BEARING-6205`) and flags shortfalls.
+  * **`POST /create-pr`** — Validates order quantities, computes total INR commitment, and applies automated release strategy routing (`Auto-Approved` vs. `Plant Head Approval > ₹50,000`).
+* **Tech Stack:** Python, FastAPI, Uvicorn, Docker (`python:3.11-slim`), REST JSON APIs
